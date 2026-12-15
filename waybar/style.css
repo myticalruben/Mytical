@@ -48,6 +48,7 @@ window#waybar {
 #custom-battery,
 #clock,
 #custom-network,
+#bluetooth,
 #pulseaudio,
 #custom-power {
     padding: 3px 12px;
@@ -109,6 +110,27 @@ window#waybar {
 #custom-network.wifi {
     min-width: 24px;
     padding: 2px 6px 2px 0;
+}
+
+#bluetooth {
+    color: @neon_accent1;
+    border-color: @neon_soft1;
+    text-shadow: 0 0 8px @neon_glow1;
+}
+
+#bluetooth.connected {
+    color: @neon_accent2;
+    border-color: @neon_soft2;
+    text-shadow: 0 0 8px @neon_glow2;
+}
+
+/* Controlador apagado o bloqueado: mismo tono apagado que el volumen mudo. */
+#bluetooth.off,
+#bluetooth.disabled {
+    color: @neon_muted;
+    border-color: @neon_muted;
+    text-shadow: none;
+    box-shadow: 0 0 0 1px @neon_muted;
 }
 
 #pulseaudio {
@@ -183,6 +205,7 @@ window#waybar {
 #custom-battery:hover,
 #clock:hover,
 #custom-network:hover,
+#bluetooth:hover,
 #pulseaudio:hover {
     color: @neon_text;
     background-color: @neon_bg;

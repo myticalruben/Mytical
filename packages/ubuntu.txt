@@ -25,6 +25,8 @@ playerctl
 brightnessctl
 network-manager-gnome
 pavucontrol
+# Gestor de dispositivos Bluetooth: blueman-manager, lo abre el modulo bluetooth de waybar.
+blueman
 polkit-kde-agent-1
 # Agente polkit de GNOME: lo lanza scripts/session-start al arrancar Hyprland.
 policykit-1-gnome

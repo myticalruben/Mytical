@@ -33,6 +33,7 @@ brightnessctl     | brightness keys
 nm-applet         | network tray icon
 nm-connection-editor | waybar network click
 pavucontrol       | waybar audio click
+blueman-manager   | waybar bluetooth click
 btop              | system monitor
 magick/convert    | quickshell thumbnails (ImageMagick 7 or 6)
 nvim              | editor; its config lives in github.com/myticalruben/nvim

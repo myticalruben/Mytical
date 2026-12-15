@@ -18,6 +18,7 @@
   ],
   "modules-right": [
     "custom/network",
+    "bluetooth",
     "pulseaudio",
     "custom/power"
   ],
@@ -78,6 +79,18 @@
     "interval": 5,
     "tooltip": false,
     "on-click": "nm-connection-editor"
+  },
+  "bluetooth": {
+    "format": "",
+    "format-on": "",
+    "format-connected": " {num_connections}",
+    "format-off": "",
+    "format-disabled": "",
+    "tooltip-format": "{controller_alias}\t{controller_address}\n\n{num_connections} conectado(s)",
+    "tooltip-format-connected": "{controller_alias}\t{controller_address}\n\n{device_enumerate}",
+    "tooltip-format-enumerate-connected": "{device_alias}\t{device_address}",
+    "on-click": "blueman-manager",
+    "on-click-right": "${XDG_CONFIG_HOME:-$HOME/.config}/waybar/scripts/bluetooth-menu.sh"
   },
   "pulseaudio": {
     "format": "{icon} {volume}%",
